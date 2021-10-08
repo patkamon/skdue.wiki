@@ -1,0 +1,17 @@
+## Welcome to the Skdue Wiki!
+Skdue is a web application that makes your life easier by helping you manage your schedule. With the ability which allows you to create and manage your activities and events, you will never miss any of them.
+
+### Team Members
+* [Ditthapong](https://github.com/HuskyIsHere)  
+* [Kittison](https://github.com/touchtool)  
+* [Natchanon](https://github.com/natchanon-space)  
+* [Patkamon](https://github.com/patkamon)  
+* [Thanabardi](https://github.com/Thanabardi)  
+
+### Project Documents
+* [Project Proposal](https://docs.google.com/document/d/1ZdIS9-_TD_CAAROzRfGB1QxAL8mmSFebVxw4AjWr2yQ/edit#heading=h.pe6wpztc0dwa)
+* [Vision Statement](./Vision-Statement)
+* [Getting Started](./Getting-Started)
+
+### Iteration Plans
+* [Iteration Plan 1]()
