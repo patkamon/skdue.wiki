@@ -12,6 +12,7 @@ Skdue is a web application that makes your life easier by helping you manage you
 * [Project Proposal](https://docs.google.com/document/d/1ZdIS9-_TD_CAAROzRfGB1QxAL8mmSFebVxw4AjWr2yQ/edit#heading=h.pe6wpztc0dwa)
 * [Vision Statement](./Vision-Statement)
 * [Getting Started](./Getting-Started)
+* [Project Guideline](./Project-Guideline)
 
 ### Iteration Plans
 * [Iteration Plan 1](./Iteration-Plan-1)
