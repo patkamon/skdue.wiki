@@ -14,4 +14,4 @@ Skdue is a web application that makes your life easier by helping you manage you
 * [Getting Started](./Getting-Started)
 
 ### Iteration Plans
-* [Iteration Plan 1]()
+* [Iteration Plan 1](./Iteration-Plan-1)
