@@ -1,5 +1,5 @@
 ## Goals
-* This application has working minimal calendar.
+* This application has working calendar.
 * Users can create calendar and add events to it.
 
 ## Features
