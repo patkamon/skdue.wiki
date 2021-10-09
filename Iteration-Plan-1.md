@@ -11,4 +11,4 @@
 ## Evaluation Criteria
 * All features are working correctly.
 * After installation, index page must has a calendar with Thai national holidays.
-* Application is successfully deployed
+* Application is successfully deployed.
