@@ -10,7 +10,7 @@ Skdue is a web application that makes your life easier by helping you manage you
 
 ### Project Documents
 * [Project Proposal](https://docs.google.com/document/d/1ZdIS9-_TD_CAAROzRfGB1QxAL8mmSFebVxw4AjWr2yQ/edit#heading=h.pe6wpztc0dwa)
-* [Project Whiteboard](https://jamboard.google.com/d/1iB_wpYj0qTMekB9jfVZLBmZ4JiU3f6bvgBLjktGU23o/edit?usp=sharing)
+* [Project Jamboard](https://jamboard.google.com/d/1iB_wpYj0qTMekB9jfVZLBmZ4JiU3f6bvgBLjktGU23o/edit?usp=sharing)
 * [Vision Statement](./Vision-Statement)
 * [Getting Started](./Getting-Started)
 * [Project Guideline](./Project-Guideline)
