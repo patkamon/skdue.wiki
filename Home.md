@@ -16,4 +16,4 @@ Skdue is a web application that makes your life easier by helping you manage you
 * [Project Guideline](./Project-Guideline)
 
 ### Iteration Plans
-* [Iteration Plan 1](./Iteration-Plan-1)
+* [Iteration Plan 1](./Iteration-Plan-1) and [task board](https://github.com/patkamon/skdue/projects/1)
