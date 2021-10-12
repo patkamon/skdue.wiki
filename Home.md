@@ -13,6 +13,7 @@ Skdue is a web application that makes your life easier by helping you manage you
 * [Project Jamboard](https://jamboard.google.com/d/1iB_wpYj0qTMekB9jfVZLBmZ4JiU3f6bvgBLjktGU23o/edit?usp=sharing)
 * [Vision Statement](./Vision-Statement)
 * [Getting Started](./Getting-Started)
+* [Project API](./Project-API)
 * [Project Guideline](./Project-Guideline)
 
 ### Iteration Plans
