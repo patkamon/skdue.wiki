@@ -90,8 +90,8 @@ example response data:
     "slug": "new-holiday",
     "get_absolute_url": "/holidays/new-holiday",
     "description": "this is a new holiday",
-    "start_date": "2021-10-13 00:00:00",
-    "end_date": "2021-10-13 23:59:59",
+    "start_date": "2021-10-13T00:00:00Z",
+    "end_date": "2021-10-13T23:59:59Z",
     "status": "success",
     "msg": "calendar event created"
 }
