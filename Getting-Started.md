@@ -16,3 +16,18 @@ python manage.py loaddata calendar_data
 # run server and explorer api
 python manage.py runserver
 ```
+
+## Vue setup
+```
+# install vue
+npm install -g @vue/cli
+```
+```
+# install dependencies
+cd calendar_vue
+npm install
+```
+```
+# run frontend sever
+npm run serve
+```
