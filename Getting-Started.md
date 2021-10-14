@@ -17,7 +17,7 @@ python manage.py loaddata calendar_data
 python manage.py runserver
 ```
 
-## Vue setup
+## Vue Setup
 ```
 # install vue
 npm install -g @vue/cli
