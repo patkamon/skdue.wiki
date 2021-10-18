@@ -11,7 +11,7 @@ Skdue is a web application that makes your life easier by helping you manage you
 ### Project Documents
 * [Project Proposal](https://docs.google.com/document/d/1ZdIS9-_TD_CAAROzRfGB1QxAL8mmSFebVxw4AjWr2yQ/edit#heading=h.pe6wpztc0dwa)
 * [Project Jamboard](https://jamboard.google.com/d/1iB_wpYj0qTMekB9jfVZLBmZ4JiU3f6bvgBLjktGU23o/edit?usp=sharing)
-* [Domain Model](https://drive.google.com/file/d/1Xu2_mMAfK72p_U584PJ2d0ifFIC8Fjo2/view?usp=sharing)
+* [Django Rest Model](https://drive.google.com/file/d/1Xu2_mMAfK72p_U584PJ2d0ifFIC8Fjo2/view?usp=sharing)
 * [Vision Statement](./Vision-Statement)
 * [Getting Started](./Getting-Started)
 * [Project API](./Project-API)
