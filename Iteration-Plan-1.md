@@ -14,3 +14,5 @@
 * Application is successfully deployed.
 
 ## Milestones
+A working minimal calendar which is allow you to create an event.
+
