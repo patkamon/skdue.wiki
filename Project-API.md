@@ -2,6 +2,7 @@
 * [CalendarList](#CalendarList)
 * [CalendarEventList](#CalendarEventList)
 * [CalendarEventDetail](#CalendarEventDetail)
+* [Search](#Search)
 
 ### CalendarList
 * url: `/api/calendar/`  
@@ -111,5 +112,58 @@ example response data:
     "description": "Happy halloween!",
     "start_date": "2021-10-31T00:00:00Z",
     "end_date": "2021-10-31T23:59:59Z"
+}
+```
+
+### Search
+* url: `api/calendar/search`
+* `GET` request: return calendars and events that are not private
+
+example response data:
+```json
+{
+    "calendar": [
+        {
+            "id": 1,
+            "name": "Holidays",
+            "slug": "holidays",
+            "get_absolute_url": "/holidays"
+        },
+        {
+            "id": 2,
+            "name": "Homework",
+            "slug": "homework",
+            "get_absolute_url": "/homework"
+        }
+    ],
+    "event": [
+        {
+            "id": 1,
+            "name": "Halloween",
+            "slug": "halloween",
+            "get_absolute_url": "/holidays/halloween",
+            "description": "Happy halloween!",
+            "start_date": "2021-10-31T00:00:00Z",
+            "end_date": "2021-10-31T23:59:59Z"
+        },
+        {
+            "id": 3,
+            "name": "Math homework 1",
+            "slug": "math-homework-1",
+            "get_absolute_url": "/homework/math-homework-1",
+            "description": "Don't forget to submit math homework number 1 on this day",
+            "start_date": "2021-10-20T00:00:00Z",
+            "end_date": "2021-10-20T23:59:59Z"
+        },
+        {
+            "id": 2,
+            "name": "Columbus Day",
+            "slug": "columbus-day",
+            "get_absolute_url": "/holidays/columbus-day",
+            "description": "Happy Columbus Day!",
+            "start_date": "2021-10-11T00:00:00Z",
+            "end_date": "2021-10-11T23:59:59Z"
+        }
+    ]
 }
 ```
