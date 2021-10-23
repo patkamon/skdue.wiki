@@ -12,4 +12,4 @@
 * The application is successfully deployed.
 
 ## Milestones
-Improving the component vue of project to look like the mockup. Create the login form and deploy the first version of the project on hiroku. 
+Improving and refactoring the component vue of project to look like the mockup and fixing some bugs about API. Create the login form and deploy the first version of the project on hiroku. 
