@@ -1,5 +1,6 @@
 ## Goals
 * Refactoring the component in the application.
+* Improving some subsystems to be more sufficiently.
 * Deploy the first version.
 
 ## Features
