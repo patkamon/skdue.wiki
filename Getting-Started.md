@@ -17,6 +17,14 @@ python manage.py loaddata calendar_data
 python manage.py runserver
 ```
 
+## Django `.env` file for dev
+```
+DEBUG = True
+SECRET_KEY = this-is-my-secret-key-not-safe
+ALLOWED_HOSTS = 127.0.0.1
+CORS_ALLOWED_ORIGINS = http://localhost:8080
+```
+
 ## Vue Setup
 ```
 # install vue
