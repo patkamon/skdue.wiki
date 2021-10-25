@@ -6,7 +6,8 @@
 ## Features
 * Display list of tags on calendar.
 * User can create their own tags.
-* User can follow other user's calendar.
+* Follow system allow user to follow other user's calendar.
+* The web application provide some base tags.
 * User can create their own private events.
 * User can register and login to the web application.
 
