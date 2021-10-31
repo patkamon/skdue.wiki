@@ -58,6 +58,7 @@ when someone mention the others with tag like `#ISP21`, we should provide some s
 So that sender is able to know that who acknowledge the message
 * Add test that related to authentication
 * Add limitation to custom tag in event creation. Now user can create many custom tag as many as they want.
+* Write API documentation for new version of API.
 
 ### Recommendations from TA
 * Remove branches that we definitely don't use them again.
