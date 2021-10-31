@@ -1,7 +1,7 @@
 ## Retrospective List
 * [End of Iteration 1](#End-of-Iteration-1)
 * [End of Iteration 2](#End-of-Iteration-2)
-* [End of Iteration 3](#End-of-Iteration-2)
+* [End of Iteration 3](#End-of-Iteration-3)
 
 ## End of Iteration 1
 
