@@ -1,6 +1,7 @@
 ## Retrospective List
 * [End of Iteration 1](#End-of-Iteration-1)
 * [End of Iteration 2](#End-of-Iteration-2)
+* [End of Iteration 3](#End-of-Iteration-2)
 
 ## End of Iteration 1
 
@@ -19,3 +20,46 @@
 * Current app template is just some components stitched together
 
 ## End of Iteration 2
+
+### What we've done
+* Improve search feature, now it's able to search for event
+* Create app template, now our application is well organized
+* Create mockup registration form for authentication system in next iteration
+* Deploy our first version
+
+### What are the problem we met and the reason of it
+* Deployment is harder than we think, we have to find various solution of deployment methods that are appropriate to our project (Django + Vue).
+  * Solutions that we researched
+  1. Heroku (our first deployment method as same as the proposal) -> It's not working.
+  2. Heroku (backend) + Vercel (frontend) -> Successfully deploy frontend.
+  3. DigitalOcean -> Successfully deploy but manually done.
+
+### What went wrong or need improvement
+* History of application is not working properly. When clicking to go back, application does not go back to previous state but URL above dose.
+* From deployment, the application use `http`, so we must change it to `https`.
+* Time preset for event creation in calendar would be a great thing to add.
+
+## End of Iteration 3
+
+### What we've done
+* Apply authentication system to our application
+* Redesign domain model and create new version of API
+* Add new models according to new domain model
+
+### What are the problems we met and the reason of it
+* We have to modify Django authentication before we can apply it in our application. This task is about one day late from estimation.
+* Since authentication is the feature that we think it necessary for other new model we need to add. 
+Actually, those model required `User` model which we can use it without authentication (we can add it later), 
+but we noticed it and planned our task again
+
+### What went wrong or need improvement
+* In our Discord (team's meeting and discussing place), 
+when someone mention the others with tag like `#ISP21`, we should provide some signal like put sicker on or reply the message.
+So that sender is able to know that who acknowledge the message
+* Add test that related to authentication
+* Add limitation to custom tag in event creation. Now user can create many custom tag as many as they want.
+
+### Recommendations from TA
+* Remove branches that we definitely don't use them again.
+* Change the pull request approve method from 👍 (thumb up) to view and approve from git review change.
+* Add tag/label to issue.  
