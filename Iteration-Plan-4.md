@@ -8,7 +8,7 @@
 ## Features
 * User can filter their tags.
 * User can log in log out by using a button provided on the navigation bar. 
-* User can follow another user by following button provided on the side bar.
+* User can follow another user by following the button provided on the sidebar.
 
 ## Evaluation Criteria
 * All features are working correctly.
@@ -19,4 +19,4 @@
 * User can log out by using the logout button that the web provided.
 
 ## Milestones
-Apply follow, register, login, logout, and tags system to the frontend now users can use such a thing on the web application. The Login and logout buttons can be used on the navigation bar. The follow button is now appended on the sidebar after searching another account.
+Apply follow, register, login, logout, and tags system to the frontend now users can use such a thing on the web application. The Login and logout buttons can be used on the navigation bar. The follow button is now appended on the sidebar after searching another account. Users can render other users' calendars but not render the private tags.
