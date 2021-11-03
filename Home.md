@@ -15,7 +15,8 @@ Skdue is a web application that makes your life easier by helping you manage you
 * [Vision Statement](./Vision-Statement)
 * [Mock-up](./Mock-up)
 * [Getting Started](./Getting-Started)
-* [Project API](./Project-API)
+* [Project API v1](./Project-API)
+* [Project API v2](./Project-API-v2)
 * [Project Guideline](./Project-Guideline)
 * [Retrospective Log](./Retrospective-Log)
 
