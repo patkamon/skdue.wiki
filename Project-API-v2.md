@@ -28,6 +28,17 @@ API for authentication features like login, logout, register
     <tr><th>password</th><th>string of password</th></tr>
   </table>
 </details>
+<details>
+  <summary>Get token: <code>/api/v2/get-auth-token</code></summary>
+  <p>Get authentication token through API service using POST request</p>
+  <table>
+    <tr><th>POST request data</th><th>description</th></tr>
+    <tr><th>username</th><th>string of username</th></tr>
+    <tr><th>password</th><th>string of password</th></tr>
+  </table>
+  <p>You'll receive your token in form of JSON</p>
+  <code> {"token": "your-generated-token-here"} </code>
+</details>
 
 ## Private View
 API for load private data that required login
