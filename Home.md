@@ -19,6 +19,7 @@ Skdue is a web application that makes your life easier by helping you manage you
 * [Project API v2](./Project-API-v2)
 * [Project Guideline](./Project-Guideline)
 * [Retrospective Log](./Retrospective-Log)
+* [Code Review Script & Checklist](https://docs.google.com/document/d/1D2MnasqAV_pOnOZxo3BVdETEgLhtkDGqOVYCuXZinsE/edit?usp=sharing)
 
 ### Iteration Plans
 * [Iteration Plan 1](./Iteration-Plan-1) and [task board](https://github.com/patkamon/skdue/projects/1)
