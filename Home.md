@@ -21,6 +21,9 @@ Skdue is a web application that makes your life easier by helping you manage you
 * [Retrospective Log](./Retrospective-Log)
 * [Code Review Script & Checklist](https://docs.google.com/document/d/1D2MnasqAV_pOnOZxo3BVdETEgLhtkDGqOVYCuXZinsE/edit?usp=sharing)
 
+### Presentation
+* [Skdue Demo](https://docs.google.com/presentation/d/1HAXflNkMnwoOswYmZuXBggmn6qvOrTWiBfO4_SaKbiU/edit?usp=sharing)
+
 ### Iteration Plans
 * [Iteration Plan 1](./Iteration-Plan-1) and [task board](https://github.com/patkamon/skdue/projects/1)
 * [Iteration Plan 2](./Iteration-Plan-2) and [task board](https://github.com/patkamon/skdue/projects/2)
