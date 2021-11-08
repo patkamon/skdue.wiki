@@ -2,30 +2,31 @@
 * [End of Iteration 1](#End-of-Iteration-1)
 * [End of Iteration 2](#End-of-Iteration-2)
 * [End of Iteration 3](#End-of-Iteration-3)
+* [End of Iteration 4](#End-of-Iteration-4)
 
 ## End of Iteration 1
 
 ### What we've done
-* Calendar API
-* Create calendar and add events to it
-* Search for calendar
+* Create Calendar API.
+* Create calendar and add events to it.
+* Search for calendar.
 
-### What are the problems we met and the reason of it
+### What are the problems we met and the reason of it.
 * We introduced new tools for our project like Django Rest Framework and Vue, so we spent a lot of time just to study these things.
-* We confused about Vue component names since we didn't made agreement about component naming
+* We confused about Vue component names since we didn't made agreement about component naming.
 
 ### What went wrong or need improvement
-* Search feature can only search for calendar, but not for events
-* API which is return a list of events in specific calendar does not return 404 (not found) for not exist calendar
-* Current app template is just some components stitched together
+* Search feature can only search for calendar, but not for events.
+* API which is return a list of events in specific calendar does not return 404 (not found) for not exist calendar.
+* Current app template is just some components stitched together.
 
 ## End of Iteration 2
 
 ### What we've done
-* Improve search feature, now it's able to search for event
-* Create app template, now our application is well organized
-* Create mockup registration form for authentication system in next iteration
-* Deploy our first version
+* Improve search feature, now it's able to search for event.
+* Create app template, now our application is well organized.
+* Create mockup registration form for authentication system in next iteration.
+* Deploy our first version.
 
 ### What are the problem we met and the reason of it
 * Deployment is harder than we think, we have to find various solution of deployment methods that are appropriate to our project (Django + Vue).
@@ -42,9 +43,9 @@
 ## End of Iteration 3
 
 ### What we've done
-* Apply authentication system to our application
-* Redesign domain model and create new version of API
-* Add new models according to new domain model
+* Apply authentication system to our application.
+* Redesign domain model and create new version of API.
+* Add new models according to new domain model.
 
 ### What are the problems we met and the reason of it
 * We have to modify Django authentication before we can apply it in our application. This task is about one day late from estimation.
@@ -55,8 +56,8 @@ but we noticed it and planned our task again
 ### What went wrong or need improvement
 * In our Discord (team's meeting and discussing place), 
 when someone mention the others with tag like `#ISP21`, we should provide some signal like put sicker on or reply the message.
-So that sender is able to know that who acknowledge the message
-* Add test that related to authentication
+So that sender is able to know that who acknowledge the message.
+* Add test that related to authentication.
 * Add limitation to custom tag in event creation. Now user can create many custom tag as many as they want.
 * Write API documentation for new version of API.
 
@@ -64,3 +65,29 @@ So that sender is able to know that who acknowledge the message
 * Remove branches that we definitely don't use them again.
 * Change the pull request approve method from 👍 (thumb up) to view and approve from git review change.
 * Add tag/label to issue.  
+
+## End of Iteration 4
+
+### What we've done
+* Add tag filter.
+* Improve side bar to show more information.
+* Add follow system (a button at sidebar).
+* Modify navigation bar to handle login/logout button.
+* Add different view between private and public view.
+* Deploy second version.
+
+### What are the problems we met and the reason of it
+* Authentication is usable for back-end, but it doesn't work for front-end.
+Because this authentication not allow us to use the data across website (API - front-end).
+The solution is change old authentication to token based authentication, 
+so that whenever front-end want to use data, just request for token and set it as header.
+
+### What went wrong or need improvement
+* There are three type of tag, but one of them, the custom tag, does not implement yet.
+* History of application is not working properly. When clicking to go back, application does not go back to previous state but URL above dose.
+* When you repeatedly refresh the page, it'll blinking. 
+When you repeatedly click Skdue logo (go to private), it'll log you out.
+These happen because web application can't load the data quick enough.
+
+### Recommendations from Mr. James, our instructor.
+* OpenAPI can be use to create API documentation.
