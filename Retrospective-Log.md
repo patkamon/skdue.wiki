@@ -3,6 +3,7 @@
 * [End of Iteration 2](#End-of-Iteration-2)
 * [End of Iteration 3](#End-of-Iteration-3)
 * [End of Iteration 4](#End-of-Iteration-4)
+* [End of Iteration 5](#End-of-Iteration-5)
 
 ## End of Iteration 1
 
@@ -91,3 +92,24 @@ These happen because web application can't load the data quick enough.
 
 ### Recommendations from Mr. James, our instructor.
 * OpenAPI can be use to create API documentation.
+
+## End of Iteration 5
+
+### What we've done
+* Add edit/remove event template.
+* Add event detail API for private view with `GET`, `PUT`, and `DELETE`.
+* Add follow list in application template.
+* Add user setting page.
+* Edit test for token based authentication.
+* Prepare Google Calendar API.
+
+### What are the problems we met and the reason of it
+* Default image in user setting page can't be uploaded from front-end to back-end after loaded from database.
+To fix this, loaded image should convert into base64 before sending it back through Http-Form.
+
+### What went wrong or need improvement
+* Google OAuth can't be use in front-end site, because wrong using of link, 
+after we found this we redesign and this design will be implement in next iteration.
+* Late work for handle error.
+* In user configuration (setting) part, tag color configuration is not completed.
+* After preparation for Google API, Design of using API is first main thing to implement.
