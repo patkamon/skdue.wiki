@@ -17,18 +17,19 @@ source venv/bin/activate
 pip install -r requirements.txt
 ```
 ```
-# setup database
-python manage.py migrate
-python manage.py loaddata calendar_test_data_3
-```
-```
 # install vue
 npm install -g @vue/cli
 ```
 ```
 # install dependencies
 cd calendar_vue
-npm 
+npm install
+```
+## Set up database
+```
+# setup database
+python manage.py migrate
+python manage.py loaddata calendar_test_data_3
 ```
 ## Running server
 ```
