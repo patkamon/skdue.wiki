@@ -1,15 +1,15 @@
-## Pre Requirement
+# Pre Requirement
 
 | Module     | Required version |
 | ----------- | ----------- |
 | Python      | 3.7 or higher      |
 | Django   | 3.2.6 or higher       |
 
-## Cloning the Repository
+# Cloning the Repository
 ```
 git clone https://github.com/patkamon/skdue.git
 ```
-## Setup and activate virtual environment
+# Setup and activate virtual environment
 ### Step 1: install virtual environment for your project.
 ```
 pip install virtualenv
@@ -31,7 +31,7 @@ venv/Scripts/activate
 ```
 pip install -r requirements.txt
 ```
-## Django `.env` file for dev
+# Django `.env` file for dev
 ```
 DEBUG = True
 SECRET_KEY = this-is-my-secret-key-not-safe
@@ -40,7 +40,7 @@ CORS_ALLOWED_ORIGINS = http://localhost:8080
 CLIENT_ID = your-google-project-cliend-id
 SECRET = your-google-project-secret-key
 ```
-## Installing Vue 
+# Installing Vue 
 ### Step 1: Install vue.
 ```
 npm install -g @vue/cli
@@ -53,7 +53,7 @@ cd calendar_vue
 ```
 npm install
 ```
-## Set up database
+# Set up database
 ### Step 1: Migrate the database.
 ```
 python manage.py migrate
@@ -62,7 +62,7 @@ python manage.py migrate
 ```
 python manage.py loaddata calendar_deploy_3
 ```
-## Running the server
+# Running the server
 ### Step 1: Use one terminal for run server of the back-end to explore the api.
 ```
 python manage.py runserver
