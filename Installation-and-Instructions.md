@@ -29,7 +29,7 @@ npm install
 ```
 # setup database
 python manage.py migrate
-python manage.py loaddata calendar_test_data_3
+python manage.py loaddata calendar_deploy_3
 ```
 ## Running server
 ```
