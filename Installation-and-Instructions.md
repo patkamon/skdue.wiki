@@ -1,3 +1,24 @@
+## Cloning the Repository
+```
+git clone https://github.com/patkamon/skdue.git
+```
+## Setup and activate virtual environment
+Step 1: install virtual environment for your project.
+```
+pip install virtualenv
+```
+Step 2: Create the virtaul environment.
+```
+virtualenv venv
+```
+Step 3: activate virtual environment.
+```
+source venv/bin/activate
+```
+Step 4: Install the dependencies that used in this project.
+```
+pip install -r requirements.txt
+```
 ## Django `.env` file for dev
 ```
 DEBUG = True
@@ -7,36 +28,37 @@ CORS_ALLOWED_ORIGINS = http://localhost:8080
 CLIENT_ID = your-google-project-cliend-id
 SECRET = your-google-project-secret-key
 ```
-## Install Django and Vue 
+## Installing Vue 
+Step 1: Install vue.
 ```
-# activate virtual environment
-source venv/bin/activate
-```
-```
-# install dependencies
-pip install -r requirements.txt
-```
-```
-# install vue
 npm install -g @vue/cli
 ```
+Step 2: Get into calendar_vue for install the dependency.
 ```
-# install dependencies
 cd calendar_vue
+```
+Step 3: Install the dependency.
+```
 npm install
 ```
 ## Set up database
+Step 1: Migrate the database.
 ```
-# setup database
 python manage.py migrate
+```
+Step 2: Load the data from fixture.
+```
 python manage.py loaddata calendar_deploy_3
 ```
-## Running server
+## Running the server
+Step 1: Use one terminal for run server of the back-end to explore the api.
 ```
-# run server and explorer api
 python manage.py runserver
 ```
+Step 2: User other terminal to run server for front-end to explore vue.
 ```
-# run frontend sever
+cd calendar_vue
+```
+```
 npm run serve
 ```
