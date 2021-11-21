@@ -14,7 +14,7 @@ Skdue is a web application that makes your life easier by helping you manage you
 * [Django Rest Model](https://drive.google.com/file/d/1Xu2_mMAfK72p_U584PJ2d0ifFIC8Fjo2/view?usp=sharing)
 * [Vision Statement](./Vision-Statement)
 * [Mock-up](./Mock-up)
-* [Getting Started](./Getting-Started)
+* [Installation and Instructions](./Installation-and-Instructions)
 * [Project API v1](./Project-API)
 * [Project API v2](./Project-API-v2)
 * [Project Guideline](./Project-Guideline)
