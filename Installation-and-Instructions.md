@@ -1,3 +1,10 @@
+## Pre Requirement
+
+| Module     | Required version |
+| ----------- | ----------- |
+| Python      | 3.7 or higher      |
+| Django   | 3.2.6 or higher       |
+
 ## Cloning the Repository
 ```
 git clone https://github.com/patkamon/skdue.git
