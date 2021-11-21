@@ -67,7 +67,7 @@ python manage.py loaddata calendar_deploy_3
 ```
 python manage.py runserver
 ```
-### Step 2: User other terminal to run server for front-end to explore vue.
+### Step 2: Use other terminal to run server for front-end to explore vue.
 ```
 cd calendar_vue
 ```
