@@ -11,9 +11,14 @@ Step 2: Create the virtaul environment.
 ```
 virtualenv venv
 ```
-Step 3: activate virtual environment.
+Step 3: activate virtual environment.  
+**Mac OS/Linux**
 ```
 source venv/bin/activate
+```
+**Windows**
+```
+venv/Scripts/activate
 ```
 Step 4: Install the dependencies that used in this project.
 ```
