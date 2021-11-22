@@ -25,7 +25,7 @@ source venv/bin/activate
 ```
 **Windows**
 ```
-venv/Scripts/activate
+venv\Scripts\activate
 ```
 ### Step 4: Install the dependencies that used in this project.
 ```
