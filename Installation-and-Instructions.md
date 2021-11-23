@@ -32,6 +32,15 @@ venv\Scripts\activate
 pip install -r requirements.txt
 ```
 # Django `.env` file for dev
+*  Django 
+>  DEBUG =    
+>  SECRET_KEY = 
+- Server
+> ALLOWED_HOSTS =   
+> CORS_ALLOWED_ORIGINS = 
+- Google API
+> CLIENT_ID = your-google-project-cliend-id   
+> SECRET = your-google-project-secret-key
 ```
 DEBUG = True
 SECRET_KEY = this-is-my-secret-key-not-safe
