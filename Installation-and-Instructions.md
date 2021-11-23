@@ -49,7 +49,8 @@ CORS_ALLOWED_ORIGINS = http://localhost:8080
 CLIENT_ID = your-google-project-cliend-id
 SECRET = your-google-project-secret-key
 ```
-Place this file in <code>../skdue/mysite</code>
+Place this file in <code>../skdue/mysite</code>  
+Note: You can use only register and log in through Django and if you want to use Google authentication: Google[Google-API].
 # Installing Vue 
 ### Step 1: Install vue.
 ```
@@ -84,3 +85,5 @@ cd calendar_vue
 ```
 npm run serve
 ```
+
+# Google API
