@@ -40,6 +40,7 @@ CORS_ALLOWED_ORIGINS = http://localhost:8080
 CLIENT_ID = your-google-project-cliend-id
 SECRET = your-google-project-secret-key
 ```
+Place this file in <code>../skdue/mysite</code>
 # Installing Vue 
 ### Step 1: Install vue.
 ```
