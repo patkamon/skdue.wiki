@@ -4,6 +4,7 @@
 * [End of Iteration 3](#End-of-Iteration-3)
 * [End of Iteration 4](#End-of-Iteration-4)
 * [End of Iteration 5](#End-of-Iteration-5)
+* [End of Iteration 6](#End-of-Iteration-6)
 
 ## End of Iteration 1
 
@@ -113,3 +114,11 @@ after we found this we redesign and this design will be implement in next iterat
 * Late work for handle error.
 * In user configuration (setting) part, tag color configuration is not completed.
 * After preparation for Google API, Design of using API is first main thing to implement.
+
+## End of Iteration 6
+
+### What we've done
+
+### What are the problems we met and the reason of it
+
+### What went wrong or need improvement
