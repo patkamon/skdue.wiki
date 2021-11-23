@@ -88,5 +88,5 @@ npm run serve
 ```
 
 # Google API
-
+Skdue calendar is using Google calendar API. If you want to use
 register to [Google Cloud Platform](https://developers.google.com/workspace/guides/create-project) 
