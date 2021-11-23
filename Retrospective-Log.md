@@ -118,7 +118,19 @@ after we found this we redesign and this design will be implement in next iterat
 ## End of Iteration 6
 
 ### What we've done
+* Add tag, theme, and user configuration.
+* Add edit/remove abilities to events.
+* Add Google Calendar API and ability to sync event to database.
+* Change follow status model by adding calendar field.
 
 ### What are the problems we met and the reason of it
+* Google OAuth was not working in deployment application, because we ran `flow.run_local_server(port=8040)`
+which redirect an authentication page on local machine (deploy machine in this case).
+So we have to redesign methods to access google authentication URL. [Ref](https://google-auth-oauthlib.readthedocs.io/en/latest/reference/google_auth_oauthlib.flow.html)
+* Follow status API not returns event tag, so some features that related to tag or implemented this iteration
+might had some problem.
 
 ### What went wrong or need improvement
+* `django-allauth` module has problem with Google Calendar API integration.
+* Handle error prompt does not handle wrong URL.
+* User setting template and event sync button need improvement.
