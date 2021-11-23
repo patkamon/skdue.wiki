@@ -33,14 +33,15 @@ pip install -r requirements.txt
 ```
 # Django `.env` file for dev
 *  Django 
->  DEBUG =    
->  SECRET_KEY = 
+>  DEBUG =      
+>  SECRET_KEY = Secret key for your database.
 - Server
-> ALLOWED_HOSTS =   
-> CORS_ALLOWED_ORIGINS = 
-- Google API
-> CLIENT_ID = your-google-project-cliend-id   
-> SECRET = your-google-project-secret-key
+> ALLOWED_HOSTS = The server for front-end.   
+> CORS_ALLOWED_ORIGINS = The server for back-end.
+- Google API  
+Note: you have to set up your project on Google Cloud Platform before using google authentication.  
+> CLIENT_ID = Your google project cliend id.   
+> SECRET = Your google project secret key.  
 ```
 DEBUG = True
 SECRET_KEY = this-is-my-secret-key-not-safe
@@ -50,7 +51,7 @@ CLIENT_ID = your-google-project-cliend-id
 SECRET = your-google-project-secret-key
 ```
 Place this file in <code>../skdue/mysite</code>  
-Note: You can use only register and log in through Django and if you want to use Google authentication: Google[Google-API].
+Note: You can use only register and log in through Django and if you want to use Google authentication: [Google API](#Google-API).
 # Installing Vue 
 ### Step 1: Install vue.
 ```
@@ -87,3 +88,5 @@ npm run serve
 ```
 
 # Google API
+
+register to [Google Cloud Platform](https://developers.google.com/workspace/guides/create-project) 
