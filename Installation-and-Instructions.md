@@ -88,5 +88,9 @@ npm run serve
 ```
 
 # Google API
-Skdue calendar is using Google calendar API. If you want to use
-register to [Google Cloud Platform](https://developers.google.com/workspace/guides/create-project) 
+Skdue calendar is using Google calendar API to sync the event in the google calendar to Skdue calendar.
+### Step 1: Register google cloud console
+For using the google API you need to register to Google Cloud Platform. [step for register](https://developers.google.com/workspace/guides/create-project)
+### Step 2: Download the credentials file
+After create the project in Google cloud console going to Google cloud console to down [credentials file](https://console.cloud.google.com/apis/credentials)   
+[Example page to download](https://drive.google.com/file/d/10FAoAtuDOYSJrfRunENFyxffUbozc2kI/view?usp=sharing)
