@@ -93,6 +93,8 @@ Skdue calendar is using Google calendar API to sync the event in the google cale
 For using the google API you need to register to Google Cloud Platform. [step for register](https://developers.google.com/workspace/guides/create-project)
 ### Step 2: Create your project
 Create your project name and set the [Authorized JavaScript origins and Authorized redirect URIs](https://drive.google.com/file/d/1XbwcTUecJCt7xEY95aQ1mOSgGmmTGJZd/view?usp=sharing) for google API.
+### Step 3: Enable Google Calendar API
+For using the google calendar API, you need to go to [API Library](https://console.cloud.google.com/apis/library) and search for <code>Google calendar API</code> and looking for that name the [make it enable](https://drive.google.com/file/d/1DAgAt2tfMhplJkN0WLWC7ma6S9Rjgec8/view?usp=sharing).
 ### Step 4: Set Client ID and Client secret to .evn
 [Client ID for Web application](https://drive.google.com/file/d/1XXdqfrKHg5KEQs5fVVXUBQIxFamUauFh/view?usp=sharing) take those two Client ID and Client secret on top right of page to the .env in Skdue project.
 ### Step 5: Download the credentials file
