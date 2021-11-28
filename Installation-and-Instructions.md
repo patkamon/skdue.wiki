@@ -88,9 +88,15 @@ npm run serve
 ```
 
 # Google API
-Skdue calendar is using Google calendar API to sync the event in the google calendar to Skdue calendar.
+Skdue calendar is using Google calendar API to sync the event in the google calendar to Skdue calendar. Before you can use the google API you need to create your project first [Google Cloud Console](https://console.cloud.google.com/).
 ### Step 1: Register google cloud console
 For using the google API you need to register to Google Cloud Platform. [step for register](https://developers.google.com/workspace/guides/create-project)
-### Step 2: Download the credentials file
+### Step 2: Create your project
+Create your project name and set the [Authorized JavaScript origins and Authorized redirect URIs](https://drive.google.com/file/d/1XbwcTUecJCt7xEY95aQ1mOSgGmmTGJZd/view?usp=sharing) for google API.
+### Step 4: Set Client ID and Client secret to .evn
+[Client ID for Web application](https://drive.google.com/file/d/1XXdqfrKHg5KEQs5fVVXUBQIxFamUauFh/view?usp=sharing) take those two Client ID and Client secret on top right of page to the .env in Skdue project.
+### Step 5: Download the credentials file
 After create the project in Google cloud console going to Google cloud console to down [credentials file](https://console.cloud.google.com/apis/credentials)   
 [Example page to download](https://drive.google.com/file/d/10FAoAtuDOYSJrfRunENFyxffUbozc2kI/view?usp=sharing)
+### Step 6: Location the credential file
+After you download the credentilas file from google please rename to <code>credentials.jason</code> then locate that file in google_oauth directory. 
