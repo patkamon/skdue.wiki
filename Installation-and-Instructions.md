@@ -86,6 +86,7 @@ cd calendar_vue
 ```
 npm run serve
 ```
+Note: After this step if you doesn't create Google project you won't be able to login with google and sync the event in google calendar to Skdue calendar but you still can create and login through Skdue form.
 
 # Google API
 Skdue calendar is using Google calendar API to sync the event in the google calendar to Skdue calendar. Before you can use the google API you need to create your project first [Google Cloud Console](https://console.cloud.google.com/).
