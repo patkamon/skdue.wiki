@@ -33,7 +33,7 @@ pip install -r requirements.txt
 ```
 # Django `.env` file for dev
 *  Django 
->  DEBUG =      
+>  DEBUG = Debug mode of django.    
 >  SECRET_KEY = Secret key for your database.
 - Server
 > ALLOWED_HOSTS = The server for front-end.   
